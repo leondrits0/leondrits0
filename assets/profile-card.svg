@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 260" width="850" height="260">
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#141414" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .label {
+        font-size: 10px;
+        fill: #666666;
+        letter-spacing: 2px;
+      }
+      .key {
+        font-size: 11px;
+        fill: #707070;
+        letter-spacing: 1.5px;
+      }
+      .val {
+        font-size: 12.5px;
+        fill: #f0f0f0;
+        letter-spacing: 0.4px;
+      }
+      .val-dim {
+        font-size: 11px;
+        fill: #a0a0a0;
+        letter-spacing: 1px;
+      }
+      .title {
+        font-size: 11px;
+        fill: #d4d4d4;
+        letter-spacing: 2.5px;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinReverse {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .blink {
+        animation: pulse 2.2s ease-in-out infinite;
+      }
+      .orbit {
+        transform-origin: 695px 148px;
+        animation: spin 28s linear infinite;
+      }
+      .orbit-rev {
+        transform-origin: 695px 148px;
+        animation: spinReverse 18s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="850" height="260" fill="#060606"/>
+  <rect width="850" height="260" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="849" height="259" fill="none" stroke="#222222" stroke-width="1"/>
+
+  <!-- Corner brackets -->
+  <path d="M 1 14 L 1 1 L 14 1" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M 836 1 L 849 1 L 849 14" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M 1 246 L 1 259 L 14 259" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M 836 259 L 849 259 L 849 246" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+
+  <!-- Top Header Bar -->
+  <text x="28" y="30" class="mono title">01 / PROFILE</text>
+  <circle cx="726" cy="26" r="3" fill="#ffffff" class="blink"/>
+  <text x="738" y="30" class="mono label">SYS.ONLINE</text>
+  <line x1="24" y1="44" x2="826" y2="44" stroke="#222222" stroke-width="1"/>
+
+  <!-- Crosshair on header line -->
+  <line x1="230" y1="36" x2="230" y2="52" stroke="#555555" stroke-width="1"/>
+  <circle cx="230" cy="44" r="2.2" fill="#060606" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Left Spec Column -->
+  <text x="28" y="82" class="mono key">IDENTITY</text>
+  <text x="150" y="82" class="mono val">Leondrit  <tspan fill="#555555">//</tspan>  @leondrits0</text>
+
+  <line x1="28" y1="96" x2="540" y2="96" stroke="#161616" stroke-width="1"/>
+
+  <text x="28" y="118" class="mono key">LOCATION</text>
+  <text x="150" y="118" class="mono val">Kosovo</text>
+
+  <line x1="28" y1="132" x2="540" y2="132" stroke="#161616" stroke-width="1"/>
+
+  <text x="28" y="154" class="mono key">DISCIPLINE</text>
+  <text x="150" y="154" class="mono val">Desktop &amp; Web Software Engineering</text>
+
+  <line x1="28" y1="168" x2="540" y2="168" stroke="#161616" stroke-width="1"/>
+
+  <text x="28" y="190" class="mono key">PRIMARY</text>
+  <text x="150" y="190" class="mono val">TypeScript · Electron · Node.js</text>
+
+  <line x1="28" y1="204" x2="540" y2="204" stroke="#161616" stroke-width="1"/>
+
+  <text x="28" y="226" class="mono key">SIGNAL</text>
+  <text x="150" y="226" class="mono val">x.com/ZenithKSV</text>
+
+  <!-- Vertical Divider -->
+  <line x1="565" y1="62" x2="565" y2="238" stroke="#1c1c1c" stroke-width="1"/>
+
+  <!-- Right HUD Reticle matching leondrit.gif -->
+  <line x1="600" y1="148" x2="790" y2="148" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="695" y1="68" x2="695" y2="228" stroke="#1a1a1a" stroke-width="1"/>
+
+  <circle cx="695" cy="148" r="68" fill="none" stroke="#242424" stroke-width="1"/>
+  <circle cx="695" cy="148" r="54" fill="none" stroke="#555555" stroke-width="1" stroke-dasharray="140 50 40 30" class="orbit"/>
+  <circle cx="695" cy="148" r="38" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="60 40" class="orbit-rev"/>
+  <circle cx="695" cy="148" r="3" fill="#ffffff"/>
+
+  <!-- Reticle Labels -->
+  <text x="695" y="138" text-anchor="middle" class="mono" font-size="9" fill="#666666" letter-spacing="2">BUILD</text>
+  <text x="695" y="166" text-anchor="middle" class="mono" font-size="10" fill="#ffffff" letter-spacing="2">TS / EL</text>
+
+  <text x="585" y="78" class="mono label">HUD.01</text>
+  <text x="772" y="232" class="mono label">B&amp;W</text>
+</svg>
