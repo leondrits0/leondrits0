@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 185" width="850" height="185">
+  <defs>
+    <pattern id="grid2" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#141414" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .title {
+        font-size: 11px;
+        fill: #d4d4d4;
+        letter-spacing: 2.5px;
+      }
+      .label {
+        font-size: 9.5px;
+        fill: #666666;
+        letter-spacing: 2px;
+      }
+      .item {
+        font-size: 13px;
+        fill: #ffffff;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+      .sub {
+        font-size: 11px;
+        fill: #999999;
+        letter-spacing: 0.4px;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="850" height="185" fill="#060606"/>
+  <rect width="850" height="185" fill="url(#grid2)"/>
+  <rect x="0.5" y="0.5" width="849" height="184" fill="none" stroke="#222222" stroke-width="1"/>
+
+  <!-- Corner brackets -->
+  <path d="M 1 14 L 1 1 L 14 1" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M 836 1 L 849 1 L 849 14" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M 1 171 L 1 184 L 14 184" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+  <path d="M 836 184 L 849 184 L 849 171" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="28" y="30" class="mono title">02 / STACK &amp; TOOLCHAIN</text>
+  <text x="742" y="30" class="mono label">MATRIX.04</text>
+  <line x1="24" y1="44" x2="826" y2="44" stroke="#222222" stroke-width="1"/>
+  <line x1="615" y1="36" x2="615" y2="52" stroke="#555555" stroke-width="1"/>
+  <circle cx="615" cy="44" r="2.2" fill="#060606" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Tile 1: Languages -->
+  <rect x="28" y="64" width="186" height="96" fill="#0a0a0a" stroke="#242424" stroke-width="1"/>
+  <line x1="28" y1="90" x2="214" y2="90" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="42" y="81" class="mono label">01 // LANGUAGES</text>
+  <text x="42" y="118" class="mono item">TypeScript</text>
+  <text x="42" y="140" class="mono sub">JavaScript (ESNext)</text>
+
+  <!-- Tile 2: Runtime & Desktop -->
+  <rect x="230" y="64" width="186" height="96" fill="#0a0a0a" stroke="#242424" stroke-width="1"/>
+  <line x1="230" y1="90" x2="416" y2="90" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="244" y="81" class="mono label">02 // CORE</text>
+  <text x="244" y="118" class="mono item">Electron</text>
+  <text x="244" y="140" class="mono sub">Node.js</text>
+
+  <!-- Tile 3: Interface -->
+  <rect x="432" y="64" width="186" height="96" fill="#0a0a0a" stroke="#242424" stroke-width="1"/>
+  <line x1="432" y1="90" x2="618" y2="90" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="446" y="81" class="mono label">03 // INTERFACE</text>
+  <text x="446" y="118" class="mono item">HTML5 / CSS3</text>
+  <text x="446" y="140" class="mono sub">Modern UI Design</text>
+
+  <!-- Tile 4: Workflow -->
+  <rect x="634" y="64" width="188" height="96" fill="#0a0a0a" stroke="#242424" stroke-width="1"/>
+  <line x1="634" y1="90" x2="822" y2="90" stroke="#1a1a1a" stroke-width="1"/>
+  <text x="648" y="81" class="mono label">04 // WORKFLOW</text>
+  <text x="648" y="118" class="mono item">Git &amp; GitHub</text>
+  <text x="648" y="140" class="mono sub">Clean Architecture</text>
+</svg>
