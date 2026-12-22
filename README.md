@@ -1,58 +1,37 @@
 <div align="center">
-  <img src="./assets/leondrit.gif" width="100%" alt="Leondrit" />
+  <img src="./assets/leondrit.gif" width="100%" alt="leondrit" />
 </div>
 
 <br />
 
 <div align="center">
-  <h1>Hey, I'm Leondrit 👋</h1>
-  <p>
-    <strong>Developer from Kosovo</strong> · Building modern desktop &amp; web applications with TypeScript.
-  </p>
-
-  <p>
-    <a href="https://x.com/ZenithKSV">
-      <img src="https://img.shields.io/badge/X-@ZenithKSV-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @ZenithKSV" />
-    </a>
-    <a href="https://github.com/leondrits0">
-      <img src="https://img.shields.io/badge/GitHub-leondrits0-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub leondrits0" />
-    </a>
-  </p>
+  <img src="./assets/profile-card.svg" width="100%" alt="01 / Profile" />
 </div>
 
----
-
-### 👨‍💻 About Me
-
-- 🌍 Based in **Kosovo**
-- 💻 Focused on **TypeScript**, **Electron**, and modern **Web & Desktop Development**
-- 🛠️ Enjoy building clean, fast, and practical software from scratch
-- 🌱 Always learning new tools, architectures, and ways to ship better products
-
----
-
-### 🧰 Tech Stack & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
-
-### 🚀 Current Focus
-
-- Building cross-platform desktop apps with **Electron + TypeScript**
-- Writing cleaner, strongly typed code and refining UI/UX details
-- Exploring open-source projects and shipping new ideas
-
----
+<br />
 
 <div align="center">
-  <sub>Thanks for stopping by! Feel free to connect on <a href="https://x.com/ZenithKSV">X (@ZenithKSV)</a>.</sub>
+  <img src="./assets/stack-card.svg" width="100%" alt="02 / Stack & Toolchain" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://x.com/ZenithKSV">
+    <img src="https://img.shields.io/badge/X-@ZenithKSV-060606?style=flat-square&logo=x&logoColor=ffffff&labelColor=141414" alt="X @ZenithKSV" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/leondrits0">
+    <img src="https://img.shields.io/badge/GITHUB-@leondrits0-060606?style=flat-square&logo=github&logoColor=ffffff&labelColor=141414" alt="GitHub @leondrits0" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/LOC-KOSOVO-060606?style=flat-square&labelColor=141414" alt="Kosovo" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/MODE-B%26W-060606?style=flat-square&labelColor=141414" alt="B&W" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="LEOND.SYS // B&W" />
 </div>
